@@ -187,6 +187,12 @@ A privacy-focused complaint portal designed for college students and departments
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Bala-ce&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Bala-ce&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
 
-<img width="
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bala-ce&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+
+<br/><br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=Bala-ce&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
