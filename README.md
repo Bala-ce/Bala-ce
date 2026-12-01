@@ -181,6 +181,34 @@ A privacy-focused complaint portal designed for college students and departments
 </tr>
 </table>
 
+<h2 align="center">⚡ My LeetCode Journey</h2>
+
+<p align="center">
+  I regularly solve coding problems on LeetCode to improve my
+  problem-solving skills and get better at writing efficient code.
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/Balajiraja2007/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+  <a href="https://github.com/Bala-ce/Leetcode-solutions-from-1-dec-2026">
+    <img src="https://img.shields.io/badge/My%20Solutions-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/Balajiraja2007?theme=dark&font=Baloo&ext=heatmap" width="90%" />
+</p>
+
+<p align="center">
+  <b>💻 Languages:</b> Java
+  <br>
+  <b>📂 Solutions:</b>
+  <a href="https://github.com/Bala-ce/Leetcode-solutions-from-1-dec-2026">
+    View My LeetCode Repository
+  </a>
+</p>
 ---
 
 ## 📈 My GitHub Activity
